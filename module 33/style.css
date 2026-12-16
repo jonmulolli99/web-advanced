@@ -1,0 +1,15 @@
+#age_error{
+    visibility: hidden;
+    color: red;
+}
+
+
+#age_validation{
+    visibility: hidden;
+    color: red;
+}
+
+#name_validation{
+    visibility: hidden;
+    color: red;
+}
